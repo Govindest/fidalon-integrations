@@ -1,0 +1,22 @@
+# Local expense example for Haystack
+
+Run a local pipeline with one component ranking two fictional scores. Point 2 wins. No model, online retrieval, persistence or upstream component listing.
+
+Test target is CPython 3.12 on Apple Silicon with uv. Dependencies include fidalon 0.2.1, haystack-ai 2.31.1. Start with a clean shell without credentials. Installation downloads pinned wheels. The example needs no API key, hosted service or model.
+
+```sh
+uv venv --python 3.12 .venv
+uv pip install --python .venv/bin/python --only-binary :all: --strict --require-hashes -r requirements.lock
+.venv/bin/python -B test_example.py
+.venv/bin/python -B example.py allowed
+.venv/bin/python -B example.py denied
+.venv/bin/python -B example.py report_timeout
+```
+
+Expected results are REPORTED with point 2 and eight fictional microdollars, DENIED with zero local calls, and REPORT_UNCERTAIN with one local call. Never retry an ambiguous purchase based on these examples. Every scenario is independent. There is no durable record across runs.
+
+The Fidalon SDK builds requests. A scripted local fixture supplies decisions and report acknowledgments. The one-cent ceiling and observed amount are invented. No external price, payment authority, account balance, settlement or certification is established. Never use a simulated permission to make a purchase.
+
+The two [public fixture files](https://github.com/Govindest/fidalon-integrations/tree/b21e1a5829957b8b2d21131618460146dd15cce4/resource-examples) retain [their original notice](fixture/LICENSE). [MIT for original code](LICENSE) · [Dependency terms](THIRD_PARTY.md). Independent example. No endorsement or listing implied.
+
+Maintenance and issues · Fidalon Engineering. Use the [public reporting instructions](https://fidalon.com/security) for security concerns. Omit credentials and private data.

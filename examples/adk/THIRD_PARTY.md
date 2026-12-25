@@ -1,0 +1,170 @@
+# Dependency notices
+
+The MIT grant in LICENSE covers original Fidalon material only. No dependency code is bundled. Install separately under upstream terms. Keep all upstream license, attribution and notice files with any redistributed dependencies. This inventory reports metadata for the tested environment. Consult the original distribution for the full terms.
+
+## Python
+
+- [aiohappyeyeballs 2.7.1](https://pypi.org/project/aiohappyeyeballs/2.7.1/) · PSF-2.0
+- [aiohttp 3.14.5](https://pypi.org/project/aiohttp/3.14.5/) · Apache-2.0 AND MIT
+- [aiosignal 1.4.0](https://pypi.org/project/aiosignal/1.4.0/) · Apache 2.0
+- [aiosqlite 0.22.1](https://pypi.org/project/aiosqlite/0.22.1/) · License :: OSI Approved :: MIT License
+- [annotated-doc 0.0.7](https://pypi.org/project/annotated-doc/0.0.7/) · MIT
+- [annotated-types 0.8.0](https://pypi.org/project/annotated-types/0.8.0/) · MIT
+- [anyio 4.16.0](https://pypi.org/project/anyio/4.16.0/) · MIT
+- [attrs 26.1.0](https://pypi.org/project/attrs/26.1.0/) · MIT
+- [authlib 1.10.0](https://pypi.org/project/authlib/1.10.0/) · BSD-3-Clause
+- [certifi 2026.11.20](https://pypi.org/project/certifi/2026.11.20/) · MPL-2.0
+- [cffi 2.1.1](https://pypi.org/project/cffi/2.1.1/) · MIT-0
+- [charset-normalizer 3.5.3](https://pypi.org/project/charset-normalizer/3.5.3/) · MIT
+- [click 8.5.1](https://pypi.org/project/click/8.5.1/) · BSD-3-Clause
+- [cryptography 51.0.1](https://pypi.org/project/cryptography/51.0.1/) · Apache-2.0 OR BSD-3-Clause
+- [distro 1.9.0](https://pypi.org/project/distro/1.9.0/) · Apache License, Version 2.0
+- [fastapi 0.168.5](https://pypi.org/project/fastapi/0.168.5/) · MIT
+- [frozenlist 1.8.0](https://pypi.org/project/frozenlist/1.8.0/) · Apache-2.0
+- [google-adk 2.17.1](https://pypi.org/project/google-adk/2.17.1/) · License :: OSI Approved :: Apache Software License
+- [google-auth 2.63.7](https://pypi.org/project/google-auth/2.63.7/) · Apache 2.0
+- [google-genai 3.12.0](https://pypi.org/project/google-genai/3.12.0/) · Apache-2.0
+- [graphviz 0.21](https://pypi.org/project/graphviz/0.21/) · MIT
+- [h11 0.16.0](https://pypi.org/project/h11/0.16.0/) · MIT
+- [httpcore 1.0.9](https://pypi.org/project/httpcore/1.0.9/) · BSD-3-Clause
+- [httpcore2 2.18.2](https://pypi.org/project/httpcore2/2.18.2/) · BSD-3-Clause
+- [httpx 0.29.0](https://pypi.org/project/httpx/0.29.0/) · BSD-3-Clause
+- [httpx-sse 0.4.3](https://pypi.org/project/httpx-sse/0.4.3/) · MIT
+- [httpx2 2.18.2](https://pypi.org/project/httpx2/2.18.2/) · BSD-3-Clause
+- [idna 3.22](https://pypi.org/project/idna/3.22/) · BSD-3-Clause
+- [joserfc 1.8.0](https://pypi.org/project/joserfc/1.8.0/) · BSD-3-Clause
+- [jsonschema 4.26.0](https://pypi.org/project/jsonschema/4.26.0/) · MIT
+- [jsonschema-specifications 2025.9.1](https://pypi.org/project/jsonschema-specifications/2025.9.1/) · MIT
+- [mcp 1.30.0](https://pypi.org/project/mcp/1.30.0/) · MIT
+- [multidict 7.3.0](https://pypi.org/project/multidict/7.3.0/) · Apache-2.0
+- [opentelemetry-api 1.45.2](https://pypi.org/project/opentelemetry-api/1.45.2/) · Apache-2.0
+- [opentelemetry-sdk 1.45.2](https://pypi.org/project/opentelemetry-sdk/1.45.2/) · Apache-2.0
+- [opentelemetry-semantic-conventions 0.66b2](https://pypi.org/project/opentelemetry-semantic-conventions/0.66b2/) · Apache-2.0
+- [packaging 26.4](https://pypi.org/project/packaging/26.4/) · Apache-2.0 OR BSD-2-Clause
+- [propcache 0.5.4](https://pypi.org/project/propcache/0.5.4/) · Apache-2.0
+- [pyasn1 0.6.5](https://pypi.org/project/pyasn1/0.6.5/) · BSD-2-Clause
+- [pyasn1-modules 0.4.2](https://pypi.org/project/pyasn1-modules/0.4.2/) · BSD
+- [pycparser 3.12](https://pypi.org/project/pycparser/3.12/) · BSD-3-Clause
+- [pydantic 2.14.4](https://pypi.org/project/pydantic/2.14.4/) · MIT
+- [pydantic-core 2.50.5](https://pypi.org/project/pydantic-core/2.50.5/) · MIT
+- [pydantic-settings 2.16.4](https://pypi.org/project/pydantic-settings/2.16.4/) · MIT
+- [pyjwt 2.15.1](https://pypi.org/project/pyjwt/2.15.1/) · MIT
+- [python-dotenv 1.2.4](https://pypi.org/project/python-dotenv/1.2.4/) · BSD-3-Clause
+- [python-multipart 0.0.37](https://pypi.org/project/python-multipart/0.0.37/) · Apache-2.0
+- [pyyaml 6.0.5](https://pypi.org/project/pyyaml/6.0.5/) · MIT
+- [referencing 0.37.0](https://pypi.org/project/referencing/0.37.0/) · MIT
+- [requests 2.34.2](https://pypi.org/project/requests/2.34.2/) · Apache-2.0
+- [rpds-py 2026.12.2](https://pypi.org/project/rpds-py/2026.12.2/) · MIT
+- [sniffio 1.3.1](https://pypi.org/project/sniffio/1.3.1/) · MIT OR Apache-2.0
+- [sse-starlette 4.0.2](https://pypi.org/project/sse-starlette/4.0.2/) · BSD-3-Clause
+- [starlette 1.11.2](https://pypi.org/project/starlette/1.11.2/) · BSD-3-Clause
+- [tenacity 9.1.4](https://pypi.org/project/tenacity/9.1.4/) · Apache 2.0
+- [truststore 0.10.5](https://pypi.org/project/truststore/0.10.5/) · MIT
+- [typing-extensions 4.16.0](https://pypi.org/project/typing-extensions/4.16.0/) · PSF-2.0
+- [typing-inspection 0.4.5](https://pypi.org/project/typing-inspection/0.4.5/) · MIT
+- [urllib3 2.8.1](https://pypi.org/project/urllib3/2.8.1/) · MIT
+- [uvicorn 0.58.0](https://pypi.org/project/uvicorn/0.58.0/) · BSD-3-Clause
+- [watchdog 7.1.1](https://pypi.org/project/watchdog/7.1.1/) · Apache-2.0
+- [websockets 15.0.1](https://pypi.org/project/websockets/15.0.1/) · BSD-3-Clause
+- [yarl 1.25.1](https://pypi.org/project/yarl/1.25.1/) · Apache-2.0
+
+## Node
+
+- @hono/node-server 2.2.0 · MIT
+- @modelcontextprotocol/sdk 1.32.2 · MIT
+- accepts 2.0.0 · MIT
+- ajv 8.20.0 · MIT
+- ajv-formats 3.0.1 · MIT
+- body-parser 2.4.0 · MIT
+- content-type 2.1.0 · MIT
+- bytes 3.1.2 · MIT
+- call-bind-apply-helpers 1.0.2 · MIT
+- call-bound 1.0.4 · MIT
+- content-disposition 2.0.1 · MIT
+- content-type 1.0.5 · MIT
+- cookie 0.7.2 · MIT
+- cookie-signature 1.2.2 · MIT
+- cors 2.8.6 · MIT
+- cross-spawn 7.1.2 · MIT
+- debug 4.4.3 · MIT
+- depd 2.0.0 · MIT
+- dunder-proto 1.0.1 · MIT
+- ee-first 1.1.1 · MIT
+- encodeurl 2.0.3 · MIT
+- es-define-property 1.0.1 · MIT
+- es-errors 1.3.0 · MIT
+- es-object-atoms 1.1.2 · MIT
+- escape-html 1.0.3 · MIT
+- etag 1.8.1 · MIT
+- eventsource 3.0.7 · MIT
+- eventsource-parser 3.1.1 · MIT
+- express 5.3.0 · MIT
+- express-rate-limit 8.7.6 · MIT
+- content-type 2.1.0 · MIT
+- fast-deep-equal 3.1.3 · MIT
+- fast-uri 3.1.9 · BSD-3-Clause
+- fidalon 0.2.1 · MIT
+- fidalon-mcp 0.2.1 · MIT
+- fidalon-verify 0.1.1 · MIT
+- finalhandler 2.1.1 · MIT
+- forwarded 0.2.0 · MIT
+- fresh 2.0.0 · MIT
+- function-bind 1.1.2 · MIT
+- get-intrinsic 1.3.0 · MIT
+- get-proto 1.0.1 · MIT
+- gopd 1.2.0 · MIT
+- has-symbols 1.1.0 · MIT
+- hasown 2.0.4 · MIT
+- hono 4.13.28 · MIT
+- http-errors 2.0.1 · MIT
+- iconv-lite 0.7.3 · MIT
+- inherits 2.0.4 · ISC
+- ip-address 10.7.8 · MIT
+- ipaddr.js 1.9.1 · MIT
+- is-promise 4.0.0 · MIT
+- isexe 2.0.0 · ISC
+- jose 6.3.1 · MIT
+- json-schema-traverse 1.0.0 · MIT
+- json-schema-typed 8.0.2 · BSD-2-Clause
+- math-intrinsics 1.1.0 · MIT
+- media-typer 1.1.1 · MIT
+- merge-descriptors 2.0.0 · MIT
+- mime-db 1.54.0 · MIT
+- mime-types 3.0.2 · MIT
+- ms 2.1.3 · MIT
+- negotiator 1.1.0 · MIT
+- content-type 2.1.0 · MIT
+- object-assign 4.1.1 · MIT
+- object-inspect 1.14.0 · MIT
+- on-finished 2.4.2 · MIT
+- once 1.4.0 · ISC
+- parseurl 1.3.3 · MIT
+- path-key 3.1.1 · MIT
+- path-to-regexp 8.4.2 · MIT
+- pkce-challenge 5.0.2 · MIT
+- proxy-addr 2.0.8 · MIT
+- qs 6.17.2 · BSD-3-Clause
+- range-parser 1.3.0 · MIT
+- raw-body 3.0.2 · MIT
+- require-from-string 2.0.2 · MIT
+- router 2.3.0 · MIT
+- safer-buffer 2.1.2 · MIT
+- send 1.2.1 · MIT
+- serve-static 2.2.1 · MIT
+- setprototypeof 1.2.0 · ISC
+- shebang-command 2.0.0 · MIT
+- shebang-regex 3.0.0 · MIT
+- side-channel 1.1.1 · MIT
+- side-channel-list 1.0.1 · MIT
+- side-channel-map 1.0.1 · MIT
+- side-channel-weakmap 1.0.2 · MIT
+- statuses 2.0.2 · MIT
+- toidentifier 1.0.1 · MIT
+- type-is 2.1.0 · MIT
+- content-type 2.1.0 · MIT
+- unpipe 1.0.0 · MIT
+- vary 1.1.2 · MIT
+- which 2.0.2 · ISC
+- wrappy 1.0.2 · ISC
+- zod 4.6.6 · MIT
+- zod-to-json-schema 3.25.2 · ISC
