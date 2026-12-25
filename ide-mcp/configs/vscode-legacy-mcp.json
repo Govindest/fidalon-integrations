@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "fidalon-core-offline": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "--yes",
+        "--ignore-scripts",
+        "fidalon-mcp@0.2.1"
+      ]
+    }
+  }
+}

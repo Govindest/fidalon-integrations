@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "fidalon-core-offline": {
+      "command": "npx",
+      "args": [
+        "--yes",
+        "--ignore-scripts",
+        "fidalon-mcp@0.2.1"
+      ]
+    }
+  }
+}

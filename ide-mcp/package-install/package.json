@@ -1,0 +1,8 @@
+{
+  "name": "fidalon-core-spend-examples",
+  "version": "0.2.1",
+  "private": true,
+  "dependencies": {
+    "fidalon-mcp": "0.2.1"
+  }
+}
